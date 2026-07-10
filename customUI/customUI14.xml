@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui" onLoad="RH_OnLoad">
+  <ribbon>
+    <tabs>
+      <tab id="rhTab" label="Result Hub">
+        <group id="rhFirstSetupGroup" label="First-Time Setup">
+          <button id="rhSetupWizard" label="Setup Form" imageMso="CreateTable" size="large" onAction="RH_SetupWizardButton"/>
+          <menu id="rhSetupTools" label="Setup Tools" imageMso="PropertySheet" size="large">
+            <button id="rhRefreshSetupRows" label="Refresh Semester Rows" imageMso="RefreshAll" onAction="RH_RefreshSetupRowsButton"/>
+            <button id="rhApplySetup" label="Apply Setup" imageMso="AcceptInvitation" onAction="RH_ApplySetupButton"/>
+            <button id="rhValidateSetup" label="Validate Setup" imageMso="ReviewShowMarkup" onAction="RH_ValidateSetupButton"/>
+            <button id="rhOpenSettings" label="Open Setup Tables" imageMso="PropertySheet" onAction="RH_OpenSettingsButton"/>
+          </menu>
+          <button id="rhBuildTemplate" label="Build Input Template" imageMso="TableInsert" onAction="RH_BuildInputTemplateButton"/>
+          <button id="rhBuildAllTemplates" label="Build All Templates" imageMso="TableInsertRowsAbove" onAction="RH_BuildAllTemplatesButton"/>
+          <button id="rhManualImportSheet" label="Manual Paste Sheet" imageMso="PasteDestinationFormatting" onAction="RH_ManualImportSheetButton"/>
+        </group>
+        <group id="rhSetupGroup" label="Quick Selection">
+          <comboBox id="rhDepartment" label="Department" onChange="RH_DepartmentChanged" sizeString="WWWWWWWWWWWW">
+            <item id="rhDeptCM" label="Computer Technology"/>
+            <item id="rhDeptIT" label="Information Technology"/>
+            <item id="rhDeptME" label="Mechanical Engineering"/>
+            <item id="rhDeptCE" label="Civil Engineering"/>
+            <item id="rhDeptEE" label="Electrical Engineering"/>
+            <item id="rhDeptChem" label="Chemical Engineering"/>
+            <item id="rhDeptAIML" label="AIML"/>
+          </comboBox>
+          <menu id="rhSemesterMenu" label="Semester" imageMso="AppointmentColor3">
+            <button id="rhSem1" label="1" onAction="RH_SemesterSelected"/>
+            <button id="rhSem2" label="2" onAction="RH_SemesterSelected"/>
+            <button id="rhSem3" label="3" onAction="RH_SemesterSelected"/>
+            <button id="rhSem4" label="4" onAction="RH_SemesterSelected"/>
+            <button id="rhSem5" label="5" onAction="RH_SemesterSelected"/>
+            <button id="rhSem6" label="6" onAction="RH_SemesterSelected"/>
+          </menu>
+          <menu id="rhClassMenu" label="Class" imageMso="HappyFace">
+            <button id="rhClassI" label="I" onAction="RH_ClassSelected"/>
+            <button id="rhClassII" label="II" onAction="RH_ClassSelected"/>
+            <button id="rhClassIII" label="III" onAction="RH_ClassSelected"/>
+            <button id="rhClassSS" label="SS" onAction="RH_ClassSelected"/>
+          </menu>
+          <button id="rhAcademicYear" label="Academic Year" imageMso="CalendarInsert" onAction="RH_SetAcademicYear"/>
+          <button id="rhPrepareWorkbook" label="Prepare Workbook" imageMso="TableInsert" size="large" onAction="RH_PrepareWorkbookButton"/>
+          <button id="rhCreateDemo" label="Create Demo" imageMso="FileNew" onAction="RH_CreateDemoButton"/>
+        </group>
+        <group id="rhInputGroup" label="Input">
+          <menu id="rhImportMenu" label="Import Data" imageMso="FileOpen" size="large">
+            <button id="rhImportFiles" label="Selected Files" imageMso="FileOpen" onAction="RH_ImportFilesButton"/>
+            <button id="rhImportFolder" label="Folder" imageMso="Folder" onAction="RH_ImportFolderButton"/>
+            <button id="rhNormalizeActive" label="Active Workbook" imageMso="RefreshAll" onAction="RH_NormalizeActiveWorkbookButton"/>
+            <button id="rhImportActiveSheet" label="Active Sheet" imageMso="WorksheetInsert" onAction="RH_ImportActiveSheetButton"/>
+            <button id="rhImportManualPaste" label="Manual Paste Table" imageMso="PasteAsTableSourceFormatting" onAction="RH_ImportManualPasteButton"/>
+          </menu>
+          <button id="rhValidation" label="Validation Log" imageMso="ReviewShowMarkup" onAction="RH_ShowValidationButton"/>
+        </group>
+        <group id="rhAnalysisGroup" label="Analysis">
+          <button id="rhGenerateAnalysis" label="Generate Analysis" imageMso="PivotTableInsert" size="large" onAction="RH_GenerateAnalysisButton"/>
+          <button id="rhGenerateCharts" label="Generate Charts" imageMso="ChartInsert" size="large" onAction="RH_GenerateChartsButton"/>
+        </group>
+        <group id="rhAIGroup" label="AI Insights">
+          <button id="rhGenerateAIInsights" label="Generate AI Insights" imageMso="ResearchPane" size="large" onAction="RH_GenerateAIInsightsButton"/>
+          <button id="rhAIModelPlan" label="AI Model Plan" imageMso="ReviewNewComment" onAction="RH_AIModelPlanButton"/>
+        </group>
+        <group id="rhMaintenanceGroup" label="Maintenance">
+          <button id="rhClearData" label="Clear Data" imageMso="DeleteTable" onAction="RH_ClearDataButton"/>
+          <button id="rhAbout" label="About" imageMso="Info" onAction="RH_AboutButton"/>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>

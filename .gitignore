@@ -1,0 +1,18 @@
+# Generated result workbooks and Excel lock files
+dist/*.xlsx
+dist/*.xlsm
+dist/*.xlsb
+dist/*.xls
+~$*
+*.xlk
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
+
+# Keep this repo scoped to the Excel add-in only
+ResultHubApp/
+ResultHubDesktop/
